@@ -82,10 +82,6 @@ The CNN consists of:
 
 The model achieves high accuracy on the MNIST test set, with detailed performance metrics and visualizations available in the notebook.
 
-## Author
 
-Ouafae El Faidi
 
-## License
 
-This project is open source and available under the MIT License.
