@@ -84,7 +84,7 @@ The model achieves high accuracy on the MNIST test set, with detailed performanc
 
 ## Author
 
-Wafae El Faidi
+Ouafae El Faidi
 
 ## License
 
